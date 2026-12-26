@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1 — 2026-12-27
+- **작업 폴더의 파이썬 파일을 첫 실행 설정이 실행하던 문제 수정.** `setup.sh`가 파이썬을 `-I -X utf8`로 띄워 작업 폴더의 `json.py` 같은 파일을 부르지 않는다.
+
 ## 0.2.0 — 2026-11-23
 - Codex에서도 같은 스킬로 동작: SKILL.md에 실행 환경 블록을 넣고 `references/codex.md`에 Codex 질문 도구 순서(async → Plan → 번호 블록 → `codex exec`는 묻지 않음)와 경로 차이를 정리했다.
 - 첫 실행 설정 스크립트가 Codex에서는 아무것도 하지 않는다. Claude Code 동작은 그대로다.
